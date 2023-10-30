@@ -7,8 +7,8 @@ Para estas ramas la nomenclatura a seguir será la siguiente:
 
 Donde:
 Tipo: es el tipo de rama, concretamente habrá dos tipos: feat o hotfix.
-X: es el número de la issue a implementar.
-Se añade el ejemplo de un commit que siga las reglas definidas:
+* X: es el número de la issue a implementar.
+* Se añade el ejemplo de un commit que siga las reglas definidas:
 	feat - 2
 
 
@@ -19,13 +19,13 @@ Para los commits  la nomenclatura a seguir será la siguiente:
 [X] - [prefijo] ([descripción])
 
 Donde:
-X: es el id de la issue asociada
-prefijo: seria uno de los siguientes
-feat: se añade una nueva funcionalidad al repositorio.
-fix: se realizan cambios para arreglar una funcionalidad que no operaba correctamente. 
-test: se añade la implementación de un test de la aplicación.
-doc: se añade un documento al repositorio.
-descripción:  pequeño resumen de que se aquello que se ha modificado
+* X: es el id de la issue asociada
+* prefijo: seria uno de los siguientes
+> 1. feat: se añade una nueva funcionalidad al repositorio.
+> 2. fix: se realizan cambios para arreglar una funcionalidad que no operaba correctamente. 
+> 3. test: se añade la implementación de un test de la aplicación.
+> 4. doc: se añade un documento al repositorio.
+* descripción:  pequeño resumen de que se aquello que se ha modificado
 Se añade el ejemplo de un commit que siga las reglas definidas:
 	2 - feat (añadido pintado de gráficas y estudio de datos)
 
