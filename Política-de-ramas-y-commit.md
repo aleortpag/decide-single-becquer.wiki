@@ -8,7 +8,7 @@ Para estas ramas la nomenclatura a seguir será la siguiente:
 Donde:
 Tipo: es el tipo de rama, concretamente habrá dos tipos: feat o hotfix.
 * X: es el número de la issue a implementar.
-* Se añade el ejemplo de un commit que siga las reglas definidas:
+* Se añade el ejemplo de una rama que siga las reglas definidas:
 	feat - 2
 
 
