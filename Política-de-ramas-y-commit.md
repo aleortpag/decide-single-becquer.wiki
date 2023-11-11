@@ -23,10 +23,10 @@ Para los commits  la nomenclatura a seguir será la siguiente:
 Donde:
 * X: es el id de la issue asociada
 * prefijo: seria uno de los siguientes
-  * 1. feat: se añade una nueva funcionalidad al repositorio.
-  * 2. fix: se realizan cambios para arreglar una funcionalidad que no operaba correctamente. 
-  * 3. test: se añade la implementación de un test de la aplicación.
-  * 4. doc: se añade un documento al repositorio.
+  * feat: se añade una nueva funcionalidad al repositorio.
+  * fix: se realizan cambios para arreglar una funcionalidad que no operaba correctamente. 
+  * test: se añade la implementación de un test de la aplicación.
+  * doc: se añade un documento al repositorio.
 * descripción:  pequeño resumen de que se aquello que se ha modificado
 Se añade el ejemplo de un commit que siga las reglas definidas:
 	2 - feat (añadido pintado de gráficas y estudio de datos)
