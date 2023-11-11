@@ -1,8 +1,8 @@
 ## Decide-Part-Maroma
 
-* Grupo 2
-* Curso escolar: 2021/2022
+* Grupo 1
 * Asignatura: Evolución y gestión de la configuración
+* Curso escolar: 2023/2024
 
 ## Miembros del grupo
 
