@@ -1,6 +1,6 @@
 Dentro de la gestión del código fuente, describimos la estrategia de ramas y la política de commits.
 
-# Estrategia de ramas:
+## Estrategia de ramas
 La estrategia de ramas que vamos a usar se basará en GitFlow, la cual indicará cómo se crearán, usarán y llamarán las propias ramas. Tendremos una rama central “develop” desde la cual partirán cada una de las ramas referentes a las issues.
 Para estas ramas la nomenclatura a seguir será la siguiente:
 
@@ -13,7 +13,7 @@ Tipo: es el tipo de rama, concretamente habrá dos tipos: feat o hotfix.
 	feat - 2
 
 
-# Patrón de commits
+## Patrón de commits
 Con el propósito de seguir unas buenas prácticas se ha definido un patrón que se seguirá estrictamente a la hora de realizar cada commit al repositorio. 
 En primer lugar, todos los verbos que aparezcan en el mensaje de commit deben estar en presente.
 Para los commits  la nomenclatura a seguir será la siguiente:
