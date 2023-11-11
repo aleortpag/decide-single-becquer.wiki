@@ -16,8 +16,8 @@ Tras cada subida al repositorio, se produce un análisis del código en la herra
 
 Estos parámetros son:
 
-    Grade: Visión general sobre la calidad de la build realizada. La nota obtenida debe ser C o superior para ser considerada válida.
-    Coverage: Porcentaje del código que se encuentra cubierto por las pruebas desarrolladas. Debe ser superior al 60% para que se considere válida.
-    Duplication: Cantidad de código duplicado en el proyecto. Debe ser inferior al 10% para que se considere válida.
-    Complex: Cantidad de ficheros que se consideran complejos. Debe ser inferior al 10% para que se considere válida.
-    Issues: Cantidad de problemas encontrados en el código fuente. Debe ser inferior al 50% para que se considere válida en función de la complejidad, objetivo y duración del proyecto. Idealmente, el porcentaje adecuado sería del 20%.
+* Grade: Visión general sobre la calidad de la build realizada. La nota obtenida debe ser C o superior para ser considerada válida.
+* Coverage: Porcentaje del código que se encuentra cubierto por las pruebas desarrolladas. Debe ser superior al 60% para que se considere válida.
+* Duplication: Cantidad de código duplicado en el proyecto. Debe ser inferior al 10% para que se considere válida.
+* Complex: Cantidad de ficheros que se consideran complejos. Debe ser inferior al 10% para que se considere válida.
+* Issues: Cantidad de problemas encontrados en el código fuente. Debe ser inferior al 50% para que se considere válida en función de la complejidad, objetivo y duración del proyecto. Idealmente, el porcentaje adecuado sería del 20%.
