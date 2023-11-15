@@ -23,7 +23,7 @@ Para los commits  la nomenclatura a seguir será la siguiente:
 Donde:
 * X: es el id de la issue asociada
 * prefijo: seria uno de los siguientes
-  * feature: se añade una nueva funcionalidad al repositorio.
+  * feat: se añade una nueva funcionalidad al repositorio.
   * fix: se realizan cambios para arreglar una funcionalidad que no operaba correctamente. 
   * test: se añade la implementación de un test de la aplicación.
   * doc: se añade un documento al repositorio.
@@ -31,7 +31,7 @@ Donde:
 
 Se añade el ejemplo de un commit que siga las reglas definidas:
 
-**002 - feature (añadido pintado de gráficas y estudio de datos)**
+**002 - feat (añadido pintado de gráficas y estudio de datos)**
 
 Siempre que se realice un commit a una rama, antes de realizar el merge de la misma se realizará una revisión por parte de otro compañero del equipo, para asegurar el correcto funcionamiento del incremento y la claridad y limpieza del código añadido.
 
