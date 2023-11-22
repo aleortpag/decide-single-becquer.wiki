@@ -10,6 +10,7 @@ El plan de gestión de cambios está compuesto por el conjunto de procedimiento 
 
 | Plantilla | Resolución de cambio |
 | ---- | ---- |
+| Descripción | Descripción del cambio/incidencia |
 | Fecha de resolución | Fecha en la que se implementa el cambio |
 | Tiempo real empleado | Sumatorio total del tiempo empleado por parte de todos los integrantes encargados del cambio |
 | Solución implementada | Descripción detallada de la solución realizada para resolver la solicitud de cambio |
