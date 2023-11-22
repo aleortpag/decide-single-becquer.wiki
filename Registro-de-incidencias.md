@@ -17,5 +17,4 @@
 | Descripción | Replanificación de los incrementos |
 | Fecha de resolución | 22/11/2023 |
 | Tiempo real empleado | 1,5h |
-| Solución implementada | Se aumentan los incrementos, para aumentar el peso del proyecto  
-* Se elimina la tarea de traducción. |
+| Solución implementada | Se aumentan los incrementos, para aumentar el peso del proyecto. Hemos eliminado la tarea 002 y se añaden otras a cambio |
