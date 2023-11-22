@@ -46,6 +46,17 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
   * Viera Vázquez, Jesús
   * Zuleta Toro, Santiago
 * Acuerdos tomados:
-  * Acuerdo 2021-02-01: Identificación de las tareas relativas a la documentación del proyecto correspondiente al M2
-  * Acuerdo 2021-02-02: Asignación de las tareas relativas a la documentación del proyecto correspondiente al M2 - M3
+  * Acuerdo 2023-02-01: Identificación de las tareas relativas a la documentación del proyecto correspondiente al M2
+  * Acuerdo 2023-02-02: Asignación de las tareas relativas a la documentación del proyecto correspondiente al M2 - M3
 
+#### Acta 2023-03 ####
+* Fecha: 22/11/2023
+* Asistentes:
+  * Ávila Sánchez, Rafael
+  * Ortiz Pagador, Alejandro
+  * Viera Vázquez, Jesús
+  * Zuleta Toro, Santiago
+* Acuerdos tomados:
+  * Acuerdo 2023-03-01: Resolución de las incidencias 001, 002 y 003
+  * Acuerdo 2023-03-02: Replanificación de los incrementos
+  * Acuerdo 2023-03-03: Ampliación de los incrementos
