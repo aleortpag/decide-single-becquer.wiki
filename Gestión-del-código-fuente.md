@@ -18,10 +18,9 @@ Con el propósito de seguir unas buenas prácticas se ha definido un patrón que
 En primer lugar, todos los verbos que aparezcan en el mensaje de commit deben estar en presente.
 Para los commits  la nomenclatura a seguir será la siguiente:
 
-**[X] - [prefijo] ([descripción])**
+**[prefijo] ([descripción])**
 
 Donde:
-* X: es el id de la issue asociada
 * prefijo: seria uno de los siguientes
   * feat: se añade una nueva funcionalidad al repositorio.
   * fix: se realizan cambios para arreglar una funcionalidad que no operaba correctamente. 
