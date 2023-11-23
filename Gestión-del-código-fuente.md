@@ -1,7 +1,7 @@
 Dentro de la gestión del código fuente, describimos la estrategia de ramas y la política de commits.
 
 ## Estrategia de ramas
-La estrategia de ramas que vamos a usar se basará en GitFlow, la cual indicará cómo se crearán, usarán y llamarán las propias ramas. Tendremos una rama central “main” desde la cual partirán cada una de las ramas referentes a las issues.
+La estrategia de ramas que vamos a usar se basará en GitFlow, la cual indicará cómo se crearán, usarán y llamarán las propias ramas. Tendremos una rama central “main” desde la cual partirán cada una de las ramas referentes a las features.
 Para estas ramas la nomenclatura a seguir será la siguiente:
 
 **[Tipo] - [X]**
