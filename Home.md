@@ -8,10 +8,10 @@
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
-[Ávila Sánchez, Rafael] |  |
-[Ortiz Pagador, Alejandro] |  |
-[Viera Vázquez, Jesús] |  |
-[Zuleta Toro, Santiago] |  |
+[Ávila Sánchez, Rafael] | 10 |
+[Ortiz Pagador, Alejandro] | 10 |
+[Viera Vázquez, Jesús] | 10 |
+[Zuleta Toro, Santiago] | 10 |
 
 [Ávila Sánchez, Rafael]:https://github.com/rafavisan
 [Ortiz Pagador, Alejandro]:https://github.com/aleortpag
