@@ -10,7 +10,6 @@ Miembro del equipo  | Implicación |
 ------------- | ------------- |
 [Ávila Sánchez, Rafael] |  |
 [Ortiz Pagador, Alejandro] |  |
-[Vicente Vázquez, Eugenio] |  |
 [Viera Vázquez, Jesús] |  |
 [Zuleta Toro, Santiago] |  |
 
